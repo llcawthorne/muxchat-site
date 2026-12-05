@@ -32,7 +32,7 @@ configured provider endpoint.
 Conversations, summaries, pinned threads, and provider settings are stored
 locally on your device in Application Support and UserDefaults.
 
-## On-Device Voice Dictation &amp; Speech
+## On-Device Voice Dictation & Speech
 
 - **Dictation:** Uses Apple's **on-device Speech Recognition**
   (`requiresOnDeviceRecognition = true`). Microphone access is used only while
@@ -47,10 +47,10 @@ Prompts dictated on Apple Watch are relayed locally to your paired iPhone via
 Apple `WatchConnectivity`. All API keys remain exclusively in your iPhone
 Keychain.
 
-## Subscriptions &amp; Billing
+## Subscriptions & Billing
 
-All 14-day free trials, Unlimited Annual subscriptions, and Unlimited Lifetime
-purchases are processed directly by Apple via StoreKit 2.
+All 2-week free trials, Annual subscriptions, and Lifetime purchases are
+processed directly by Apple via StoreKit 2.
 
 ## Contact
 

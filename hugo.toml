@@ -10,6 +10,7 @@ enableRobotsTXT = true
   appStoreURL = ''
   appStoreBadge = ''
   appIcon = 'images/app-icon.png'
+  appIconUI = 'images/app-icon-192.png'
   # Optional 1200x630 social preview image relative to static/ (falls back to appIcon).
   ogImage = ''
   # Add entries for iPad, Mac, iPhone, and Apple Watch screenshots relative to static/ with alt text.

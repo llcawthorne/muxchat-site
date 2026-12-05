@@ -123,16 +123,16 @@ unified OpenAI-compatible gateway tied to your existing Vercel account.
    `creator/model` IDs such as `anthropic/claude-sonnet-4.6`).
 3. Check off the models you want in your comparison swarm.
 
-## Direct, Local &amp; Hybrid Setups {#hybrid}
+## Direct, Local & Hybrid Setups {#hybrid}
 
-> **Mix &amp; Match Example:** Pair **AWS Bedrock** (for Claude, Nova, and
+> **Mix & Match Example:** Pair **AWS Bedrock** (for Claude, Nova, and
 > DeepSeek) with a direct **Google Gemini** key (free tier available) and a
 > local **Ollama** model running on your Mac or Tailscale (`.ts.net`) server.
 >
 > **Try Without Any Keys:** Add built-in **Mock Providers** anytime to test
 > Stepped Reveal, Fastest First, and Retry Failed completely offline.
 
-## Shared Keychain Credentials &amp; Fetch Live Models {#keychain}
+## Shared Keychain Credentials & Fetch Live Models {#keychain}
 
 - **Shared Keychain Credentials:** Models imported from the same gateway share
   one secure Apple Keychain entry. When you rotate an expiring key on one
