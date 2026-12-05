@@ -16,13 +16,12 @@ MuxChat is a Bring-Your-Own-Key client with zero token markup. Any API token
 usage is billed directly by your chosen AI provider or gateway (or free if you
 use local Ollama, free-tier Gemini, or `:free` OpenRouter models).
 
-### What is included in the free tier vs. paid unlock?
+### How do the free trial and pricing work?
 
-The **Free Tier** includes up to **3 real registered providers** free forever,
-plus **unlimited Mock providers** for offline testing. Upgrading to **Unlimited
-Annual** (`$9.99/year` after a 14-day free trial) or **Unlimited Lifetime**
-(`$24.99` one-time) unlocks unlimited providers across Mac, iPad, iPhone, and
-Apple Watch.
+MuxChat includes a **2-week free trial** with full access across Mac, iPad,
+iPhone, and Apple Watch. After the trial, choose **Annual** (`$9.99/year`,
+cancel anytime in Apple Account Settings) or **Lifetime** (`$24.99` one-time
+unlock).
 
 ### How do shared gateway keys work?
 
