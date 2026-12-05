@@ -1,0 +1,59 @@
+{{- $title := printf "%s | %s" .Title site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s — BYOK Multi-Model AI Client for Mac, iPad, iPhone & Watch" site.Title -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = printf "Page Not Found | %s" site.Title -}}
+{{- end -}}
+{{- $description := .Description | default site.Params.description -}}
+{{- $ogImage := site.Params.ogImage | default site.Params.appIcon -}}
+{{- $twitterCard := "summary" -}}
+{{- if site.Params.ogImage -}}
+  {{- $twitterCard = "summary_large_image" -}}
+{{- end -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+{{- if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- end }}
+<meta name="theme-color" content="#f6f7fc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090722" media="(prefers-color-scheme: dark)">
+{{- with site.Params.appIcon }}
+<link rel="icon" type="image/png" href="{{ . | relURL }}">
+<link rel="apple-touch-icon" href="{{ . | relURL }}">
+{{- end }}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">
+{{- with $ogImage }}
+<meta property="og:image" content="{{ . | absURL }}">
+<meta property="og:image:alt" content="{{ site.Title }} app icon">
+{{- end }}
+<meta name="twitter:card" content="{{ $twitterCard }}">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+{{- with $ogImage }}
+<meta name="twitter:image" content="{{ . | absURL }}">
+{{- end }}
+{{- if .IsHome }}
+  {{- $schema := dict
+    "@context" "https://schema.org"
+    "@type" "SoftwareApplication"
+    "name" site.Title
+    "applicationCategory" "ProductivityApplication"
+    "operatingSystem" "macOS, iPadOS, iOS, watchOS"
+    "description" $description
+    "url" site.Home.Permalink
+  -}}
+  {{- with site.Params.appIcon -}}
+    {{- $schema = merge $schema (dict "image" (. | absURL)) -}}
+  {{- end -}}
+  {{- with site.Params.appStoreURL -}}
+    {{- $schema = merge $schema (dict "downloadUrl" .) -}}
+  {{- end -}}
+<script type="application/ld+json">{{ $schema | jsonify (dict "noHTMLEscape" true) | safeJS }}</script>
+{{- end -}}

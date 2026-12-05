@@ -1,0 +1,37 @@
+baseURL = 'https://muxchat.cawthorne.dev/'
+locale = 'en-US'
+title = 'MuxChat'
+disableKinds = ['taxonomy', 'term', 'rss']
+enableRobotsTXT = true
+
+[params]
+  description = 'Ask one prompt across Claude, GPT, Gemini, DeepSeek, Grok, and local Ollama models at once — with on-device voice dictation, an Apple Watch companion, and Bring-Your-Own-Key privacy on Mac, iPad, and iPhone.'
+  supportEmail = 'muxchat@cawthorne.dev'
+  appStoreURL = ''
+  appStoreBadge = ''
+  appIcon = 'images/app-icon.png'
+  # Optional 1200x630 social preview image relative to static/ (falls back to appIcon).
+  ogImage = ''
+  # Add entries for iPad, Mac, iPhone, and Apple Watch screenshots relative to static/ with alt text.
+  screenshots = []
+
+[build]
+  [build.buildStats]
+    enable = true
+
+  [[build.cachebusters]]
+    source = 'assets/notwatching/hugo_stats\.json'
+    target = 'css'
+
+[module]
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+
+  [[module.mounts]]
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'
+    disableWatch = true
+
+[security.exec]
+  allow = ['^node$', '^tailwindcss$']
