@@ -18,10 +18,11 @@ use local Ollama, free-tier Gemini, or `:free` OpenRouter models).
 
 ### How do the free trial and pricing work?
 
-MuxChat includes a **2-week free trial** with full access across Mac, iPad,
-iPhone, and Apple Watch. After the trial, choose **Annual** (`$9.99/year`,
-cancel anytime in Apple Account Settings) or **Lifetime** (`$24.99` one-time
-unlock).
+The **Annual** plan (`$9.99/year`) includes a **2-week free trial** with full
+access across Mac, iPad, iPhone, and Apple Watch, and **automatically renews at
+`$9.99/year`** unless canceled at least 24 hours before the trial ends in
+**Settings → [Your Name] → Subscriptions**. If you prefer not to subscribe, you
+can buy the **Lifetime** one-time unlock (`$24.99`, no free trial) instead.
 
 ### How do shared gateway keys work?
 
